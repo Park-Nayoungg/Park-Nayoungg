@@ -28,7 +28,10 @@
 ### 🔥 Streak
 
 <p align="center">
-    <img src="https://streak-stats.demolab.com?user=Park-Nayoungg&theme=default&hide_border=true&ring=008F91&fire=008F91&currStreakLabel=008F91&sideLabels=4B4B4B&dates=7C7C7C" alt="GitHub Streak" />
+    <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Park-Nayoungg&hide_border=true&background=0D1117&stroke=30363D&ring=5CC9C2&fire=5CC9C2&currStreakLabel=5CC9C2&currStreakNum=E6EDF3&sideNums=E6EDF3&sideLabels=9198A1&dates=7D8590" />
+        <img src="https://streak-stats.demolab.com?user=Park-Nayoungg&hide_border=true&theme=default&ring=008F91&fire=008F91&currStreakLabel=008F91&sideLabels=4B4B4B&dates=7C7C7C" alt="GitHub Streak" />
+    </picture>
 </p>
 
 <br />
