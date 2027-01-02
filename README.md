@@ -22,6 +22,46 @@
 
 <h3><img src="./profile/code.svg" width="21" alt="" />&nbsp; Tech Stack</h3>
 
-<p><strong>Languages</strong> &nbsp; Python · TypeScript · JavaScript<br />
-<strong>Web &amp; Mobile</strong> &nbsp; React · React Native<br />
-<strong>Backend &amp; Data</strong> &nbsp; Spring Boot · NestJS · PostgreSQL · SQLite</p>
+<p><strong>Languages</strong><br />
+    <img src="./profile/stack/python.svg" alt="Python" title="Python" width="24" height="24" /> &nbsp;
+    <img src="./profile/stack/java.svg" alt="Java" title="Java" width="24" height="24" /> &nbsp;
+    <img src="./profile/stack/typescript.svg" alt="TypeScript" title="TypeScript" width="24" height="24" /> &nbsp;
+    <img src="./profile/stack/javascript.svg" alt="JavaScript" title="JavaScript" width="24" height="24" /> &nbsp;
+    <img src="./profile/stack/php.svg" alt="PHP" title="PHP" width="24" height="24" /> &nbsp;
+    <img src="./profile/stack/kotlin.svg" alt="Kotlin" title="Kotlin" width="24" height="24" /> &nbsp;
+    <img src="./profile/stack/swift.svg" alt="Swift" title="Swift" width="24" height="24" />
+</p>
+
+<p><strong>Web &amp; Mobile</strong><br />
+    <img src="./profile/stack/html.svg" alt="HTML/CSS" title="HTML/CSS" width="24" height="24" /> &nbsp;
+    <img src="./profile/stack/react.svg" alt="React · React Native" title="React · React Native" width="24" height="24" /> &nbsp;
+    <img src="./profile/stack/vite.svg" alt="Vite" title="Vite" width="24" height="24" /> &nbsp;
+    <img src="./profile/stack/expo.svg" alt="Expo" title="Expo" width="24" height="24" /> &nbsp;
+    <img src="./profile/stack/android.svg" alt="Android" title="Android" width="24" height="24" />
+</p>
+
+<p><strong>Backend</strong><br />
+    <img src="./profile/stack/spring.svg" alt="Spring Boot" title="Spring Boot" width="24" height="24" /> &nbsp;
+    <img src="./profile/stack/nestjs.svg" alt="NestJS" title="NestJS" width="24" height="24" /> &nbsp;
+    <img src="./profile/stack/prisma.svg" alt="Prisma" title="Prisma" width="24" height="24" />
+</p>
+
+<p><strong>Database</strong><br />
+    <img src="./profile/stack/mysql.svg" alt="MySQL" title="MySQL" width="24" height="24" /> &nbsp;
+    <img src="./profile/stack/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" width="24" height="24" /> &nbsp;
+    <img src="./profile/stack/redis.svg" alt="Redis" title="Redis" width="24" height="24" /> &nbsp;
+    <img src="./profile/stack/sqlite.svg" alt="SQLite" title="SQLite" width="24" height="24" />
+</p>
+
+<p><strong>AI &amp; Automation</strong><br />
+    <img src="./profile/stack/openai.svg" alt="OpenAI API" title="OpenAI API" width="24" height="24" /> &nbsp;
+    <img src="./profile/stack/selenium.svg" alt="Selenium" title="Selenium" width="24" height="24" />
+</p>
+
+<p><strong>Infra &amp; Tools</strong><br />
+    <img src="./profile/stack/aws.svg" alt="AWS (S3, EC2)" title="AWS (S3, EC2)" width="24" height="24" /> &nbsp;
+    <img src="./profile/stack/firebase.svg" alt="Firebase" title="Firebase" width="24" height="24" /> &nbsp;
+    <img src="./profile/stack/vercel.svg" alt="Vercel" title="Vercel" width="24" height="24" /> &nbsp;
+    <img src="./profile/stack/git.svg" alt="Git" title="Git" width="24" height="24" /> &nbsp;
+    <img src="./profile/stack/figma.svg" alt="Figma" title="Figma" width="24" height="24" />
+</p>
