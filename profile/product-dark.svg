@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="386" height="126" viewBox="0 0 386 126" role="img" aria-label="상품 운영 자동화 · 거래처 상품 등록과 판매처별 재고 관리">
+    <style>text {font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif}</style>
+    <rect x="4" y="4" width="378" height="118" rx="10" stroke="#3d4753" fill="none"/>
+    <path transform="translate(23 22)" d="M3 7l9-5 9 5v10l-9 5-9-5z M3 7l9 5 9-5 M12 12v10 M7.5 4.5l9 5" stroke="#77ddd5" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="55" y="41" font-size="17" font-weight="700" letter-spacing="-.5" fill="#f0f6fc">상품 운영 자동화</text>
+    <text x="24" y="72" font-size="15" letter-spacing="-.45" fill="#d1d9e0">거래처 상품 등록과 판매처별 재고 관리</text>
+    <text x="24" y="100" font-size="13" fill="#acb8c4">Python · SQLite · Commerce API</text>
+</svg>

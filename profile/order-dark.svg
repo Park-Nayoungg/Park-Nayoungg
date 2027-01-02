@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="386" height="126" viewBox="0 0 386 126" role="img" aria-label="주문 처리 자동화 · 재고 확인부터 출고 판단, 송장 전송까지 자동화">
+    <style>text {font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif}</style>
+    <rect x="4" y="4" width="378" height="118" rx="10" stroke="#3d4753" fill="none"/>
+    <path transform="translate(23 22)" d="M3 5h18v15H3z M3 10h18 M7 15h3 M14 15l2 2 3-4" stroke="#77ddd5" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="55" y="41" font-size="17" font-weight="700" letter-spacing="-.5" fill="#f0f6fc">주문 처리 자동화</text>
+    <text x="24" y="72" font-size="15" letter-spacing="-.45" fill="#d1d9e0">재고 확인부터 출고 판단, 송장 전송까지 자동화</text>
+    <text x="24" y="100" font-size="13" fill="#acb8c4">Python · SQLite · Selenium</text>
+</svg>

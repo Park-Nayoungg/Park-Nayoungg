@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="182" viewBox="0 0 800 182" role="img" aria-label="Nayoung Park · Full Stack Developer · AI &amp; Automation">
+    <style>text {font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif}</style>
+    <defs>
+        <radialGradient id="mist">
+            <stop stop-color="#27b7ae" stop-opacity=".32"/>
+            <stop offset="1" stop-color="#27b7ae" stop-opacity="0"/>
+        </radialGradient>
+    </defs>
+    <ellipse cx="136" cy="69" rx="178" ry="109" fill="url(#mist)"/>
+    <ellipse cx="661" cy="127" rx="154" ry="108" fill="url(#mist)" opacity=".66"/>
+    <ellipse cx="448" cy="23" rx="160" ry="100" fill="url(#mist)" opacity=".3"/>
+    <g text-anchor="middle">
+        <text x="400" y="92" font-size="49" font-weight="800" letter-spacing="-2.1" fill="#15191e">Nayoung Park</text>
+        <text x="400" y="132" font-size="18" font-weight="600" fill="#006f70">Full Stack Developer  ·  AI &amp; Automation</text>
+    </g>
+</svg>
